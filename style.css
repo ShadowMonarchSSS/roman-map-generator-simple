@@ -1,0 +1,32 @@
+.box {
+    color: white;
+    background-color: rgb(3, 3, 69);
+    font-family: sans-serif;
+    padding: 2rem;
+    text-align: center;
+}
+
+.number {
+    padding:7px;
+    background-color: gray;
+    color: white;
+}
+
+.converter {
+    width:11rem ;
+    padding: 5px;
+    background-color: orange;
+}
+.result {
+    text-align: center;
+    background-color: rgb(3, 3, 69);
+    width: 15rem;
+    height: 3rem;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: larger;
+    font-family: sans-serif;
+    font-weight: bold;
+}
